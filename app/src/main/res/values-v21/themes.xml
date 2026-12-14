@@ -1,0 +1,13 @@
+<resources>
+    <!-- API 21+ 用 Material 主题；31+ 再被 values-v31 覆盖（带启动画面）。 -->
+    <style name="Theme.GomokuTv" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#56D6C9</item>
+        <item name="android:navigationBarColor">#0A1520</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

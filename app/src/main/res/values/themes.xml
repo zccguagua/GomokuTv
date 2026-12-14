@@ -1,0 +1,14 @@
+<resources>
+    <!--
+      API 19（Android 4.4）基线主题：Theme.Material 是 API 21 才有的，低版本会直接
+      找不到父样式。21+ 用 values-v21 里的同名主题覆盖。
+    -->
+    <style name="Theme.GomokuTv" parent="android:style/Theme.Holo.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
